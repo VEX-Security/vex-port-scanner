@@ -15,7 +15,8 @@ A simple TCP port scanner in Python with logging
 - Start port: 443
 - End Port: 445
 - 445 IS OPEN
-  Port 445 is open on Windows because of file sharing (SMB)
+
+Port 445 is open on Windows because of file sharing (SMB)
   
 ## Legal
 - Only scan computers you own or have clear permission to scan 
